@@ -26,7 +26,11 @@ export default function Home() {
   className="mb-4 text-black placeholder:text-gray-400 bg-white border border-gray-300 focus:ring-2 focus:ring-blue-500"
 />
 
-         
+         {/* Input adicionado */}
+          <Input 
+  placeholder="Senha" 
+  className="mb-4 text-black placeholder:text-gray-400 bg-white border border-gray-300 focus:ring-2 focus:ring-blue-500"
+/>
 
           <div className="space-y-4">
             <Link href="/login">
